@@ -3,8 +3,10 @@
    ========================================================================== */
 
 :root {
-  --accent: #C15F3C;
-  --accent-dark: #A14A2F;
+  --accent: #C1E1C1;
+  --accent-dark: #527752;
+  --accent-text: #416A43;
+  --accent-contrast: #203520;
   --bg: #FAF9F5;
   --sidebar: #F5F4ED;
   --text: #2C2C2C;
@@ -18,6 +20,7 @@
 }
 
 .dark {
+  --accent-text: #C1E1C1;
   --bg: #1A1815;
   --sidebar: #201D18;
   --text: #E8E6E3;
@@ -62,13 +65,17 @@ p {
 }
 
 a {
-  color: var(--accent);
+  color: var(--accent-text);
   text-decoration: none;
   transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
 }
 
 a:hover {
   color: var(--accent-dark);
+}
+
+.dark a:hover {
+  color: var(--accent-text);
 }
 
 .container {
@@ -146,11 +153,11 @@ a:hover {
 }
 
 .nav-desktop a:hover {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .nav-desktop .nav-cta {
-  color: #FAF9F5;
+  color: var(--accent-contrast);
   background: var(--accent);
   padding: 0.55rem 1.1rem;
   border-radius: 8px;
@@ -183,7 +190,7 @@ a:hover {
 
 .icon-btn:hover {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .icon-btn svg {
@@ -253,7 +260,7 @@ a:hover {
 
 .btn-primary {
   background: var(--accent);
-  color: #FAF9F5;
+  color: var(--accent-contrast);
 }
 
 .btn-primary:hover {
@@ -269,13 +276,13 @@ a:hover {
 
 .btn-secondary:hover {
   border-color: var(--accent);
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .btn-text {
   background: none;
   border: none;
-  color: var(--accent);
+  color: var(--accent-text);
   font-family: var(--font-body);
   font-size: 0.88rem;
   font-weight: 600;
@@ -310,7 +317,7 @@ a:hover {
   font-weight: 600;
   letter-spacing: 0.09em;
   text-transform: uppercase;
-  color: var(--accent);
+  color: var(--accent-text);
   margin-bottom: 1rem;
 }
 
@@ -321,7 +328,7 @@ a:hover {
 }
 
 .accent-text {
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .hero-tagline {
@@ -388,7 +395,7 @@ a:hover {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .meta-label {
@@ -413,7 +420,7 @@ a:hover {
   font-family: var(--font-heading);
   font-weight: 700;
   font-size: 1rem;
-  color: var(--accent);
+  color: var(--accent-text);
   padding-top: 0.15rem;
 }
 
@@ -501,7 +508,7 @@ a:hover {
   background: var(--bg);
   display: inline-grid;
   place-items: center;
-  color: var(--accent);
+  color: var(--accent-text);
   margin-bottom: 1.25rem;
 }
 
@@ -528,7 +535,7 @@ a:hover {
 
 .feature-list li::before {
   content: "— ";
-  color: var(--accent);
+  color: var(--accent-text);
   font-weight: 700;
 }
 
@@ -550,7 +557,7 @@ a:hover {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: var(--accent);
+  color: var(--accent-text);
   margin-bottom: 0.35rem;
 }
 
@@ -579,7 +586,7 @@ a:hover {
   font-family: var(--font-heading);
   font-size: 1.1rem;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--accent-text);
   margin-bottom: 0.75rem;
 }
 
@@ -603,7 +610,7 @@ a:hover {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.07em;
-  color: var(--accent);
+  color: var(--accent-text);
   margin-bottom: 0.75rem;
 }
 
@@ -651,7 +658,7 @@ a:hover {
   font-family: var(--font-body);
   font-size: 1.4rem;
   font-weight: 400;
-  color: var(--accent);
+  color: var(--accent-text);
   transition: transform 0.2s ease;
 }
 
@@ -698,7 +705,7 @@ a:hover {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--accent);
+  color: var(--accent-text);
 }
 
 .contact-value {
@@ -829,7 +836,7 @@ a:hover {
   margin: 0.6rem 0 0;
   font-size: 0.88rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--accent-text);
   min-height: 1.25rem;
   text-align: center;
 }
