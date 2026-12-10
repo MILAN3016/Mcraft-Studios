@@ -4,7 +4,13 @@ const path = require("node:path");
 
 const port = process.env.PORT ? Number(process.env.PORT) : 3000;
 const maxBodyBytes = 10 * 1024;
-const allowedServices = new Set(["Website", "Project Report", "PPT"]);
+const allowedServices = new Set([
+  "Website",
+  "Project Report",
+  "PPT",
+  "Hardware Components Project",
+  "Hardware Integrated with Website"
+]);
 const allowedDeadlines = new Set([
   "Within 3 days (Urgent)",
   "Within 1 week",

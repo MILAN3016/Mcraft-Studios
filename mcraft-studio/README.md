@@ -30,6 +30,7 @@ mcraft-studio/
 3. In the project settings, copy the project URL and the `service_role` secret key. Keep the secret key private.
 
 The inquiry table has Row Level Security enabled and no public read access. Only the server uses the secret key to insert validated inquiries.
+If you already created the table with the previous version, run the updated `supabase/schema.sql` again to allow the new hardware service options.
 
 ## Run Locally
 

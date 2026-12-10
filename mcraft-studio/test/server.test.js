@@ -52,7 +52,7 @@ test("saves a validated inquiry using the server-only Supabase key", async () =>
       email: "customer@example.com",
       mobile: "+91 98765 43210",
       projectTitle: "Library Portal",
-      services: ["Website", "PPT"],
+      services: ["Website", "PPT", "Hardware Components Project", "Hardware Integrated with Website"],
       deadline: "Within 1 week",
       notes: "Please share a quote.",
       website: ""
@@ -68,7 +68,7 @@ test("saves a validated inquiry using the server-only Supabase key", async () =>
     email: "customer@example.com",
     mobile: "+91 98765 43210",
     project_title: "Library Portal",
-    services: ["Website", "PPT"],
+    services: ["Website", "PPT", "Hardware Components Project", "Hardware Integrated with Website"],
     deadline: "Within 1 week",
     notes: "Please share a quote."
   });
